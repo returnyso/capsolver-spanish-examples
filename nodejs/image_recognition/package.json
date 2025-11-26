@@ -1,0 +1,16 @@
+{
+  "name": "capsolver-image-recognition",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Demo de CapSolver para Reconocimiento de Imagenes",
+  "scripts": {
+    "ocr": "node image_to_text.js",
+    "recaptcha": "node recaptcha_classification.js",
+    "awswaf": "node awswaf_classification.js",
+    "vision": "node vision_engine.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.0"
+  }
+}

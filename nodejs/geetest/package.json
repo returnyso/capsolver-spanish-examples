@@ -1,0 +1,14 @@
+{
+  "name": "capsolver-geetest",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Demo de CapSolver para Geetest",
+  "scripts": {
+    "v3": "node geetest_v3.js",
+    "v4": "node geetest_v4.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.0"
+  }
+}

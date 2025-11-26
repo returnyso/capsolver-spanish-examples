@@ -1,0 +1,27 @@
+[package]
+name = "capsolver-image-recognition"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+reqwest = { version = "0.12", features = ["json", "blocking"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+dotenvy = "0.15"
+base64 = "0.22"
+
+[[bin]]
+name = "image_to_text"
+path = "src/image_to_text.rs"
+
+[[bin]]
+name = "recaptcha_classification"
+path = "src/recaptcha_classification.rs"
+
+[[bin]]
+name = "awswaf_classification"
+path = "src/awswaf_classification.rs"
+
+[[bin]]
+name = "vision_engine"
+path = "src/vision_engine.rs"

@@ -1,0 +1,15 @@
+{
+  "name": "capsolver-recaptchav2",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Demo de CapSolver para ReCaptcha V2",
+  "scripts": {
+    "start": "node main.js",
+    "invisible": "node recaptchav2_invisible.js",
+    "enterprise": "node recaptchav2_enterprise.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.0"
+  }
+}

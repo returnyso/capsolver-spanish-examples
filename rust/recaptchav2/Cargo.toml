@@ -1,0 +1,22 @@
+[package]
+name = "capsolver-recaptchav2"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+reqwest = { version = "0.12", features = ["json", "blocking"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+dotenvy = "0.15"
+
+[[bin]]
+name = "recaptchav2"
+path = "src/main.rs"
+
+[[bin]]
+name = "recaptchav2_invisible"
+path = "src/recaptchav2_invisible.rs"
+
+[[bin]]
+name = "recaptchav2_enterprise"
+path = "src/recaptchav2_enterprise.rs"
